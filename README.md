@@ -5,7 +5,7 @@ A backend-focused, full-stack job search web application built with **Python**, 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-3.1-black?logo=flask&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-ORM-red?logo=python&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-SQL-red?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <p align="center">
